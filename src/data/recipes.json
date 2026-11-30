@@ -1,0 +1,1698 @@
+[
+  {
+    "id": "recipe_001",
+    "name": "Овсянка с сухофруктами",
+    "category": "Завтрак",
+    "servings": 2,
+    "cookingTime": 10,
+    "waterRequiredMl": 450,
+    "estimatedKcalPerServing": 520,
+    "ingredients": [
+      {
+        "name": "Овсяные хлопья",
+        "quantity": 160
+      },
+      {
+        "name": "Изюм",
+        "quantity": 30
+      },
+      {
+        "name": "Курага",
+        "quantity": 30
+      },
+      {
+        "name": "Сахар",
+        "quantity": 20
+      },
+      {
+        "name": "Сухое молоко",
+        "quantity": 30
+      }
+    ],
+    "steps": [
+      "Вскипятить воду.",
+      "Добавить хлопья и сухофрукты.",
+      "Варить или запарить 5–7 минут.",
+      "Добавить сухое молоко и сахар."
+    ],
+    "notes": "Можно готовить в термосе-заварнике.",
+    "tags": [
+      "завтрак",
+      "быстро"
+    ]
+  },
+  {
+    "id": "recipe_002",
+    "name": "Гречневая каша с тушёнкой",
+    "category": "Завтрак / горячее",
+    "servings": 2,
+    "cookingTime": 20,
+    "waterRequiredMl": 500,
+    "estimatedKcalPerServing": 610,
+    "ingredients": [
+      {
+        "name": "Гречка",
+        "quantity": 180
+      },
+      {
+        "name": "Тушёнка говяжья",
+        "quantity": 160
+      },
+      {
+        "name": "Лук сушёный",
+        "quantity": 10
+      },
+      {
+        "name": "Соль",
+        "quantity": 3
+      }
+    ],
+    "steps": [
+      "Промыть гречку, если есть возможность.",
+      "Залить водой и варить до готовности.",
+      "Добавить тушёнку и сушёный лук, прогреть."
+    ],
+    "notes": "Сытный вариант для холодного утра.",
+    "tags": [
+      "завтрак",
+      "горячее"
+    ]
+  },
+  {
+    "id": "recipe_003",
+    "name": "Мюсли с сухим молоком",
+    "category": "Завтрак",
+    "servings": 2,
+    "cookingTime": 5,
+    "waterRequiredMl": 300,
+    "estimatedKcalPerServing": 480,
+    "ingredients": [
+      {
+        "name": "Мюсли",
+        "quantity": 180
+      },
+      {
+        "name": "Сухое молоко",
+        "quantity": 40
+      },
+      {
+        "name": "Изюм",
+        "quantity": 30
+      },
+      {
+        "name": "Орехи",
+        "quantity": 20
+      }
+    ],
+    "steps": [
+      "Смешать сухие ингредиенты.",
+      "Добавить воду, дать постоять 3–5 минут."
+    ],
+    "notes": "Можно есть без варки, экономит газ.",
+    "tags": [
+      "завтрак",
+      "без варки"
+    ]
+  },
+  {
+    "id": "recipe_004",
+    "name": "Кускус с сыром и томатами",
+    "category": "Завтрак / горячее",
+    "servings": 2,
+    "cookingTime": 8,
+    "waterRequiredMl": 350,
+    "estimatedKcalPerServing": 560,
+    "ingredients": [
+      {
+        "name": "Кускус",
+        "quantity": 180
+      },
+      {
+        "name": "Сыр твёрдый",
+        "quantity": 50
+      },
+      {
+        "name": "Томаты сушёные",
+        "quantity": 25
+      },
+      {
+        "name": "Оливковое масло",
+        "quantity": 15
+      },
+      {
+        "name": "Соль",
+        "quantity": 3
+      }
+    ],
+    "steps": [
+      "Кускус залить кипятком, накрыть на 5 минут.",
+      "Добавить нарезанный сыр, томаты и масло.",
+      "Перемешать."
+    ],
+    "notes": "Кускус не требует длительного кипячения.",
+    "tags": [
+      "завтрак",
+      "быстро"
+    ]
+  },
+  {
+    "id": "recipe_005",
+    "name": "Рисовая молочная каша",
+    "category": "Завтрак",
+    "servings": 2,
+    "cookingTime": 18,
+    "waterRequiredMl": 550,
+    "estimatedKcalPerServing": 500,
+    "ingredients": [
+      {
+        "name": "Рис",
+        "quantity": 160
+      },
+      {
+        "name": "Сухое молоко",
+        "quantity": 40
+      },
+      {
+        "name": "Сахар",
+        "quantity": 20
+      },
+      {
+        "name": "Соль",
+        "quantity": 2
+      },
+      {
+        "name": "Изюм",
+        "quantity": 25
+      }
+    ],
+    "steps": [
+      "Варить рис в воде до мягкости.",
+      "Сухое молоко размешать отдельно с небольшим количеством воды.",
+      "Добавить молочную смесь, сахар и изюм."
+    ],
+    "notes": "",
+    "tags": [
+      "завтрак"
+    ]
+  },
+  {
+    "id": "recipe_006",
+    "name": "Пшённая каша с тыквой",
+    "category": "Завтрак",
+    "servings": 2,
+    "cookingTime": 20,
+    "waterRequiredMl": 500,
+    "estimatedKcalPerServing": 470,
+    "ingredients": [
+      {
+        "name": "Пшено",
+        "quantity": 160
+      },
+      {
+        "name": "Тыква сушёная",
+        "quantity": 40
+      },
+      {
+        "name": "Сахар",
+        "quantity": 20
+      },
+      {
+        "name": "Сухое молоко",
+        "quantity": 25
+      },
+      {
+        "name": "Соль",
+        "quantity": 2
+      }
+    ],
+    "steps": [
+      "Сушёную тыкву замочить в горячей воде.",
+      "Добавить пшено и варить до мягкости.",
+      "Вмешать сухое молоко и сахар."
+    ],
+    "notes": "",
+    "tags": [
+      "завтрак"
+    ]
+  },
+  {
+    "id": "recipe_007",
+    "name": "Яичный омлет-порошок с сухарями",
+    "category": "Завтрак",
+    "servings": 2,
+    "cookingTime": 12,
+    "waterRequiredMl": 250,
+    "estimatedKcalPerServing": 450,
+    "ingredients": [
+      {
+        "name": "Яичный порошок",
+        "quantity": 50
+      },
+      {
+        "name": "Сухари",
+        "quantity": 60
+      },
+      {
+        "name": "Сыр твёрдый",
+        "quantity": 30
+      },
+      {
+        "name": "Масло растительное",
+        "quantity": 10
+      },
+      {
+        "name": "Соль",
+        "quantity": 2
+      }
+    ],
+    "steps": [
+      "Яичный порошок развести водой по инструкции.",
+      "Разогреть масло в котелке/сковороде.",
+      "Приготовить омлет, посыпать сыром.",
+      "Подать с сухарями."
+    ],
+    "notes": "",
+    "tags": [
+      "завтрак"
+    ]
+  },
+  {
+    "id": "recipe_008",
+    "name": "Гранола с орехами",
+    "category": "Завтрак",
+    "servings": 2,
+    "cookingTime": 3,
+    "waterRequiredMl": 450,
+    "estimatedKcalPerServing": 560,
+    "ingredients": [
+      {
+        "name": "Гранола",
+        "quantity": 160
+      },
+      {
+        "name": "Орехи",
+        "quantity": 30
+      },
+      {
+        "name": "Сухое молоко",
+        "quantity": 30
+      },
+      {
+        "name": "Сухофрукты",
+        "quantity": 30
+      }
+    ],
+    "steps": [
+      "Смешать ингредиенты.",
+      "При желании добавить воду или чай."
+    ],
+    "notes": "Не требует топлива.",
+    "tags": [
+      "завтрак",
+      "без варки"
+    ]
+  },
+  {
+    "id": "recipe_009",
+    "name": "Суп с лапшой и сушёными овощами",
+    "category": "Обед",
+    "servings": 2,
+    "cookingTime": 12,
+    "waterRequiredMl": 700,
+    "estimatedKcalPerServing": 390,
+    "ingredients": [
+      {
+        "name": "Лапша быстрого приготовления",
+        "quantity": 120
+      },
+      {
+        "name": "Овощи сушёные",
+        "quantity": 30
+      },
+      {
+        "name": "Бульонный кубик",
+        "quantity": 8
+      },
+      {
+        "name": "Сушёная зелень",
+        "quantity": 3
+      }
+    ],
+    "steps": [
+      "Вскипятить воду с овощами и бульоном.",
+      "Добавить лапшу и варить по инструкции.",
+      "Посыпать зеленью."
+    ],
+    "notes": "",
+    "tags": [
+      "обед",
+      "суп"
+    ]
+  },
+  {
+    "id": "recipe_010",
+    "name": "Суп чечевичный походный",
+    "category": "Обед",
+    "servings": 2,
+    "cookingTime": 25,
+    "waterRequiredMl": 750,
+    "estimatedKcalPerServing": 450,
+    "ingredients": [
+      {
+        "name": "Чечевица красная",
+        "quantity": 160
+      },
+      {
+        "name": "Овощи сушёные",
+        "quantity": 35
+      },
+      {
+        "name": "Томатная паста сушёная",
+        "quantity": 20
+      },
+      {
+        "name": "Масло растительное",
+        "quantity": 10
+      },
+      {
+        "name": "Соль",
+        "quantity": 3
+      }
+    ],
+    "steps": [
+      "Залить чечевицу и овощи водой.",
+      "Варить 15–20 минут до мягкости.",
+      "Добавить томат и масло, довести вкус."
+    ],
+    "notes": "Красная чечевица готовится быстрее.",
+    "tags": [
+      "обед",
+      "суп"
+    ]
+  },
+  {
+    "id": "recipe_011",
+    "name": "Борщ походный",
+    "category": "Обед",
+    "servings": 2,
+    "cookingTime": 20,
+    "waterRequiredMl": 700,
+    "estimatedKcalPerServing": 420,
+    "ingredients": [
+      {
+        "name": "Смесь для борща сушёная",
+        "quantity": 50
+      },
+      {
+        "name": "Картофель сушёный",
+        "quantity": 40
+      },
+      {
+        "name": "Тушёнка говяжья",
+        "quantity": 120
+      },
+      {
+        "name": "Томатная паста сушёная",
+        "quantity": 15
+      },
+      {
+        "name": "Соль",
+        "quantity": 3
+      }
+    ],
+    "steps": [
+      "Смесь овощей и картофель залить водой.",
+      "Варить до готовности.",
+      "Добавить тушёнку и томат, прогреть."
+    ],
+    "notes": "",
+    "tags": [
+      "обед",
+      "суп"
+    ]
+  },
+  {
+    "id": "recipe_012",
+    "name": "Паста с тунцом",
+    "category": "Обед",
+    "servings": 2,
+    "cookingTime": 15,
+    "waterRequiredMl": 600,
+    "estimatedKcalPerServing": 590,
+    "ingredients": [
+      {
+        "name": "Макароны",
+        "quantity": 180
+      },
+      {
+        "name": "Тунец консервированный",
+        "quantity": 120
+      },
+      {
+        "name": "Томатная паста",
+        "quantity": 30
+      },
+      {
+        "name": "Оливковое масло",
+        "quantity": 10
+      },
+      {
+        "name": "Соль",
+        "quantity": 3
+      }
+    ],
+    "steps": [
+      "Сварить макароны, слить лишнюю воду.",
+      "Добавить тунец, томатную пасту и масло.",
+      "Перемешать и прогреть."
+    ],
+    "notes": "",
+    "tags": [
+      "обед"
+    ]
+  },
+  {
+    "id": "recipe_013",
+    "name": "Кускус с овощами",
+    "category": "Обед",
+    "servings": 2,
+    "cookingTime": 10,
+    "waterRequiredMl": 450,
+    "estimatedKcalPerServing": 460,
+    "ingredients": [
+      {
+        "name": "Кускус",
+        "quantity": 180
+      },
+      {
+        "name": "Овощи сушёные",
+        "quantity": 40
+      },
+      {
+        "name": "Оливковое масло",
+        "quantity": 15
+      },
+      {
+        "name": "Соль",
+        "quantity": 3
+      },
+      {
+        "name": "Сушёная зелень",
+        "quantity": 3
+      }
+    ],
+    "steps": [
+      "Овощи залить кипятком на 5 минут.",
+      "Добавить кускус и ещё кипяток по норме.",
+      "Накрыть на 5 минут, добавить масло и зелень."
+    ],
+    "notes": "",
+    "tags": [
+      "обед",
+      "быстро"
+    ]
+  },
+  {
+    "id": "recipe_014",
+    "name": "Пюре с мясом",
+    "category": "Обед",
+    "servings": 2,
+    "cookingTime": 10,
+    "waterRequiredMl": 500,
+    "estimatedKcalPerServing": 550,
+    "ingredients": [
+      {
+        "name": "Картофельное пюре быстрого приготовления",
+        "quantity": 160
+      },
+      {
+        "name": "Тушёнка говяжья",
+        "quantity": 150
+      },
+      {
+        "name": "Сухое молоко",
+        "quantity": 20
+      },
+      {
+        "name": "Соль",
+        "quantity": 2
+      }
+    ],
+    "steps": [
+      "Воду вскипятить.",
+      "Развести пюре с сухим молоком.",
+      "Добавить тушёнку и перемешать."
+    ],
+    "notes": "",
+    "tags": [
+      "обед",
+      "быстро"
+    ]
+  },
+  {
+    "id": "recipe_015",
+    "name": "Рис с курицей и карри",
+    "category": "Обед",
+    "servings": 2,
+    "cookingTime": 20,
+    "waterRequiredMl": 550,
+    "estimatedKcalPerServing": 570,
+    "ingredients": [
+      {
+        "name": "Рис",
+        "quantity": 180
+      },
+      {
+        "name": "Курица консервированная",
+        "quantity": 140
+      },
+      {
+        "name": "Карри",
+        "quantity": 4
+      },
+      {
+        "name": "Овощи сушёные",
+        "quantity": 25
+      },
+      {
+        "name": "Масло растительное",
+        "quantity": 10
+      }
+    ],
+    "steps": [
+      "Рис и сушёные овощи варить до готовности.",
+      "Добавить курицу, карри и масло.",
+      "Прогреть 2–3 минуты."
+    ],
+    "notes": "",
+    "tags": [
+      "обед"
+    ]
+  },
+  {
+    "id": "recipe_016",
+    "name": "Гороховый суп с копчёностями",
+    "category": "Обед",
+    "servings": 2,
+    "cookingTime": 30,
+    "waterRequiredMl": 800,
+    "estimatedKcalPerServing": 490,
+    "ingredients": [
+      {
+        "name": "Горох колотый",
+        "quantity": 150
+      },
+      {
+        "name": "Сублимированное мясо",
+        "quantity": 35
+      },
+      {
+        "name": "Овощи сушёные",
+        "quantity": 30
+      },
+      {
+        "name": "Бульонный кубик",
+        "quantity": 8
+      },
+      {
+        "name": "Соль",
+        "quantity": 2
+      }
+    ],
+    "steps": [
+      "Горох лучше заранее замочить, если это возможно.",
+      "Варить горох до мягкости.",
+      "Добавить овощи, мясо и бульон, доварить."
+    ],
+    "notes": "Долгое приготовление — учитывайте расход топлива.",
+    "tags": [
+      "обед",
+      "суп"
+    ]
+  },
+  {
+    "id": "recipe_017",
+    "name": "Суп мисо с лапшой",
+    "category": "Обед",
+    "servings": 2,
+    "cookingTime": 8,
+    "waterRequiredMl": 650,
+    "estimatedKcalPerServing": 360,
+    "ingredients": [
+      {
+        "name": "Лапша",
+        "quantity": 100
+      },
+      {
+        "name": "Паста мисо",
+        "quantity": 30
+      },
+      {
+        "name": "Водоросли сушёные",
+        "quantity": 5
+      },
+      {
+        "name": "Сушёные грибы",
+        "quantity": 15
+      },
+      {
+        "name": "Сушёная зелень",
+        "quantity": 2
+      }
+    ],
+    "steps": [
+      "Грибы и водоросли залить горячей водой.",
+      "Добавить лапшу и довести до готовности.",
+      "Мисо растворить в небольшом количестве бульона, вернуть в котелок."
+    ],
+    "notes": "Не кипятить мисо длительно.",
+    "tags": [
+      "обед",
+      "быстро"
+    ]
+  },
+  {
+    "id": "recipe_018",
+    "name": "Булгур с овощами и фасолью",
+    "category": "Обед",
+    "servings": 2,
+    "cookingTime": 18,
+    "waterRequiredMl": 500,
+    "estimatedKcalPerServing": 520,
+    "ingredients": [
+      {
+        "name": "Булгур",
+        "quantity": 180
+      },
+      {
+        "name": "Фасоль консервированная",
+        "quantity": 130
+      },
+      {
+        "name": "Овощи сушёные",
+        "quantity": 30
+      },
+      {
+        "name": "Масло растительное",
+        "quantity": 15
+      },
+      {
+        "name": "Соль",
+        "quantity": 3
+      }
+    ],
+    "steps": [
+      "Булгур сварить с сушёными овощами.",
+      "Добавить фасоль и масло.",
+      "Прогреть и перемешать."
+    ],
+    "notes": "",
+    "tags": [
+      "обед"
+    ]
+  },
+  {
+    "id": "recipe_019",
+    "name": "Макароны по-походному с тушёнкой",
+    "category": "Ужин",
+    "servings": 2,
+    "cookingTime": 18,
+    "waterRequiredMl": 650,
+    "estimatedKcalPerServing": 650,
+    "ingredients": [
+      {
+        "name": "Макароны",
+        "quantity": 200
+      },
+      {
+        "name": "Тушёнка говяжья",
+        "quantity": 180
+      },
+      {
+        "name": "Лук сушёный",
+        "quantity": 10
+      },
+      {
+        "name": "Соль",
+        "quantity": 3
+      }
+    ],
+    "steps": [
+      "Сварить макароны.",
+      "Добавить тушёнку и лук.",
+      "Прогреть вместе 2–3 минуты."
+    ],
+    "notes": "",
+    "tags": [
+      "ужин"
+    ]
+  },
+  {
+    "id": "recipe_020",
+    "name": "Гречка с грибами",
+    "category": "Ужин",
+    "servings": 2,
+    "cookingTime": 20,
+    "waterRequiredMl": 500,
+    "estimatedKcalPerServing": 500,
+    "ingredients": [
+      {
+        "name": "Гречка",
+        "quantity": 180
+      },
+      {
+        "name": "Сушёные грибы",
+        "quantity": 25
+      },
+      {
+        "name": "Лук сушёный",
+        "quantity": 10
+      },
+      {
+        "name": "Масло растительное",
+        "quantity": 15
+      },
+      {
+        "name": "Соль",
+        "quantity": 3
+      }
+    ],
+    "steps": [
+      "Грибы залить горячей водой на 10 минут.",
+      "Гречку варить с грибной водой и грибами.",
+      "Добавить лук и масло."
+    ],
+    "notes": "",
+    "tags": [
+      "ужин",
+      "вегетарианское"
+    ]
+  },
+  {
+    "id": "recipe_021",
+    "name": "Картофельное пюре с сыром",
+    "category": "Ужин",
+    "servings": 2,
+    "cookingTime": 8,
+    "waterRequiredMl": 450,
+    "estimatedKcalPerServing": 520,
+    "ingredients": [
+      {
+        "name": "Картофельное пюре быстрого приготовления",
+        "quantity": 180
+      },
+      {
+        "name": "Сыр твёрдый",
+        "quantity": 60
+      },
+      {
+        "name": "Сухое молоко",
+        "quantity": 30
+      },
+      {
+        "name": "Масло сливочное",
+        "quantity": 15
+      },
+      {
+        "name": "Соль",
+        "quantity": 2
+      }
+    ],
+    "steps": [
+      "Вскипятить воду.",
+      "Развести пюре с сухим молоком.",
+      "Добавить сыр и масло, дать расплавиться."
+    ],
+    "notes": "",
+    "tags": [
+      "ужин",
+      "быстро"
+    ]
+  },
+  {
+    "id": "recipe_022",
+    "name": "Рисовая сковородка с овощами",
+    "category": "Ужин",
+    "servings": 2,
+    "cookingTime": 20,
+    "waterRequiredMl": 550,
+    "estimatedKcalPerServing": 500,
+    "ingredients": [
+      {
+        "name": "Рис",
+        "quantity": 180
+      },
+      {
+        "name": "Овощи сушёные",
+        "quantity": 40
+      },
+      {
+        "name": "Соевый соус",
+        "quantity": 15
+      },
+      {
+        "name": "Масло растительное",
+        "quantity": 15
+      },
+      {
+        "name": "Сушёная зелень",
+        "quantity": 3
+      }
+    ],
+    "steps": [
+      "Рис варить с сушёными овощами.",
+      "В конце добавить соевый соус и масло.",
+      "Перемешать и дать настояться."
+    ],
+    "notes": "",
+    "tags": [
+      "ужин",
+      "вегетарианское"
+    ]
+  },
+  {
+    "id": "recipe_023",
+    "name": "Каша из киноа с овощами",
+    "category": "Ужин",
+    "servings": 2,
+    "cookingTime": 18,
+    "waterRequiredMl": 450,
+    "estimatedKcalPerServing": 510,
+    "ingredients": [
+      {
+        "name": "Киноа",
+        "quantity": 160
+      },
+      {
+        "name": "Овощи сушёные",
+        "quantity": 35
+      },
+      {
+        "name": "Сыр твёрдый",
+        "quantity": 40
+      },
+      {
+        "name": "Масло растительное",
+        "quantity": 10
+      },
+      {
+        "name": "Соль",
+        "quantity": 2
+      }
+    ],
+    "steps": [
+      "Киноа промыть при наличии воды.",
+      "Варить с овощами до впитывания воды.",
+      "Добавить сыр и масло."
+    ],
+    "notes": "",
+    "tags": [
+      "ужин"
+    ]
+  },
+  {
+    "id": "recipe_024",
+    "name": "Тортилья с фасолью и сыром",
+    "category": "Ужин",
+    "servings": 2,
+    "cookingTime": 7,
+    "waterRequiredMl": 450,
+    "estimatedKcalPerServing": 590,
+    "ingredients": [
+      {
+        "name": "Тортилья",
+        "quantity": 120
+      },
+      {
+        "name": "Фасоль консервированная",
+        "quantity": 140
+      },
+      {
+        "name": "Сыр твёрдый",
+        "quantity": 60
+      },
+      {
+        "name": "Томатная паста",
+        "quantity": 25
+      }
+    ],
+    "steps": [
+      "Фасоль размять с томатной пастой.",
+      "Выложить начинку и сыр на тортилью.",
+      "Свернуть; прогреть на сухой сковороде или есть холодной."
+    ],
+    "notes": "Без варки, но консервы дают дополнительный вес.",
+    "tags": [
+      "ужин",
+      "без варки"
+    ]
+  },
+  {
+    "id": "recipe_025",
+    "name": "Сублимат с добавлением масла",
+    "category": "Ужин",
+    "servings": 2,
+    "cookingTime": 8,
+    "waterRequiredMl": 450,
+    "estimatedKcalPerServing": 650,
+    "ingredients": [
+      {
+        "name": "Сублимат туристический",
+        "quantity": 180
+      },
+      {
+        "name": "Оливковое масло",
+        "quantity": 15
+      },
+      {
+        "name": "Сухари",
+        "quantity": 30
+      }
+    ],
+    "steps": [
+      "Сублимат залить горячей водой по инструкции.",
+      "Выдержать указанное время.",
+      "Добавить масло, подать с сухарями."
+    ],
+    "notes": "Масло повышает калорийность при небольшом весе.",
+    "tags": [
+      "ужин",
+      "быстро"
+    ]
+  },
+  {
+    "id": "recipe_026",
+    "name": "Пшёнка с овощами и сыром",
+    "category": "Ужин",
+    "servings": 2,
+    "cookingTime": 22,
+    "waterRequiredMl": 500,
+    "estimatedKcalPerServing": 490,
+    "ingredients": [
+      {
+        "name": "Пшено",
+        "quantity": 180
+      },
+      {
+        "name": "Овощи сушёные",
+        "quantity": 35
+      },
+      {
+        "name": "Сыр твёрдый",
+        "quantity": 50
+      },
+      {
+        "name": "Масло растительное",
+        "quantity": 10
+      },
+      {
+        "name": "Соль",
+        "quantity": 3
+      }
+    ],
+    "steps": [
+      "Пшено варить с сушёными овощами.",
+      "Когда каша готова, добавить сыр и масло.",
+      "Перемешать, настоять 2 минуты."
+    ],
+    "notes": "",
+    "tags": [
+      "ужин",
+      "вегетарианское"
+    ]
+  },
+  {
+    "id": "recipe_027",
+    "name": "Орехово-фруктовый трейл-микс",
+    "category": "Перекус",
+    "servings": 2,
+    "cookingTime": 2,
+    "waterRequiredMl": 0,
+    "estimatedKcalPerServing": 600,
+    "ingredients": [
+      {
+        "name": "Орехи",
+        "quantity": 60
+      },
+      {
+        "name": "Изюм",
+        "quantity": 40
+      },
+      {
+        "name": "Курага",
+        "quantity": 40
+      },
+      {
+        "name": "Шоколад",
+        "quantity": 30
+      }
+    ],
+    "steps": [
+      "Смешать ингредиенты и разложить по порциям."
+    ],
+    "notes": "Разделить заранее по пакетам на перекусы.",
+    "tags": [
+      "перекус",
+      "без варки"
+    ]
+  },
+  {
+    "id": "recipe_028",
+    "name": "Сэндвичи с паштетом",
+    "category": "Перекус",
+    "servings": 2,
+    "cookingTime": 5,
+    "waterRequiredMl": 0,
+    "estimatedKcalPerServing": 480,
+    "ingredients": [
+      {
+        "name": "Хлеб",
+        "quantity": 120
+      },
+      {
+        "name": "Паштет",
+        "quantity": 80
+      },
+      {
+        "name": "Огурцы маринованные",
+        "quantity": 30
+      }
+    ],
+    "steps": [
+      "Намазать паштет на хлеб.",
+      "Добавить огурцы.",
+      "Упаковать так, чтобы не размокло."
+    ],
+    "notes": "Учитывайте срок хранения открытого паштета.",
+    "tags": [
+      "перекус"
+    ]
+  },
+  {
+    "id": "recipe_029",
+    "name": "Энергетическая смесь с шоколадом",
+    "category": "Перекус",
+    "servings": 2,
+    "cookingTime": 2,
+    "waterRequiredMl": 0,
+    "estimatedKcalPerServing": 650,
+    "ingredients": [
+      {
+        "name": "Орехи",
+        "quantity": 50
+      },
+      {
+        "name": "Шоколад",
+        "quantity": 40
+      },
+      {
+        "name": "Сухофрукты",
+        "quantity": 50
+      },
+      {
+        "name": "Семечки",
+        "quantity": 20
+      }
+    ],
+    "steps": [
+      "Смешать и разделить на порции."
+    ],
+    "notes": "Высокая калорийность при небольшом весе.",
+    "tags": [
+      "перекус",
+      "без варки"
+    ]
+  },
+  {
+    "id": "recipe_030",
+    "name": "Лаваш с сыром",
+    "category": "Перекус",
+    "servings": 2,
+    "cookingTime": 5,
+    "waterRequiredMl": 0,
+    "estimatedKcalPerServing": 430,
+    "ingredients": [
+      {
+        "name": "Лаваш",
+        "quantity": 100
+      },
+      {
+        "name": "Сыр твёрдый",
+        "quantity": 80
+      },
+      {
+        "name": "Сушёная зелень",
+        "quantity": 2
+      }
+    ],
+    "steps": [
+      "Нарезать сыр, завернуть в лаваш.",
+      "При желании слегка прогреть."
+    ],
+    "notes": "Сыр выбирайте с подходящим сроком хранения.",
+    "tags": [
+      "перекус"
+    ]
+  },
+  {
+    "id": "recipe_031",
+    "name": "Горячий шоколад",
+    "category": "Напиток",
+    "servings": 2,
+    "cookingTime": 5,
+    "waterRequiredMl": 400,
+    "estimatedKcalPerServing": 220,
+    "ingredients": [
+      {
+        "name": "Какао",
+        "quantity": 20
+      },
+      {
+        "name": "Сухое молоко",
+        "quantity": 40
+      },
+      {
+        "name": "Сахар",
+        "quantity": 20
+      }
+    ],
+    "steps": [
+      "Смешать сухие ингредиенты.",
+      "Развести горячей водой, тщательно перемешать."
+    ],
+    "notes": "",
+    "tags": [
+      "напиток"
+    ]
+  },
+  {
+    "id": "recipe_032",
+    "name": "Чай с имбирём и лимоном",
+    "category": "Напиток",
+    "servings": 2,
+    "cookingTime": 5,
+    "waterRequiredMl": 500,
+    "estimatedKcalPerServing": 35,
+    "ingredients": [
+      {
+        "name": "Чай",
+        "quantity": 4
+      },
+      {
+        "name": "Имбирь сушёный",
+        "quantity": 3
+      },
+      {
+        "name": "Лимон сушёный",
+        "quantity": 8
+      },
+      {
+        "name": "Мёд",
+        "quantity": 20
+      }
+    ],
+    "steps": [
+      "Заварить чай и имбирь.",
+      "Добавить лимон.",
+      "Мёд добавлять после небольшого остывания."
+    ],
+    "notes": "",
+    "tags": [
+      "напиток"
+    ]
+  },
+  {
+    "id": "recipe_033",
+    "name": "Кофе с сухим молоком",
+    "category": "Напиток",
+    "servings": 2,
+    "cookingTime": 3,
+    "waterRequiredMl": 300,
+    "estimatedKcalPerServing": 100,
+    "ingredients": [
+      {
+        "name": "Кофе растворимый",
+        "quantity": 8
+      },
+      {
+        "name": "Сухое молоко",
+        "quantity": 20
+      },
+      {
+        "name": "Сахар",
+        "quantity": 10
+      }
+    ],
+    "steps": [
+      "Размешать кофе, сухое молоко и сахар горячей водой."
+    ],
+    "notes": "",
+    "tags": [
+      "напиток"
+    ]
+  },
+  {
+    "id": "recipe_034",
+    "name": "Сырная закуска с крекерами",
+    "category": "Перекус",
+    "servings": 2,
+    "cookingTime": 3,
+    "waterRequiredMl": 0,
+    "estimatedKcalPerServing": 440,
+    "ingredients": [
+      {
+        "name": "Крекеры",
+        "quantity": 80
+      },
+      {
+        "name": "Сыр твёрдый",
+        "quantity": 70
+      },
+      {
+        "name": "Орехи",
+        "quantity": 20
+      }
+    ],
+    "steps": [
+      "Разложить сыр, крекеры и орехи по порциям."
+    ],
+    "notes": "",
+    "tags": [
+      "перекус",
+      "без варки"
+    ]
+  },
+  {
+    "id": "recipe_035",
+    "name": "Быстрый суп-пюре",
+    "category": "Обед",
+    "servings": 2,
+    "cookingTime": 7,
+    "waterRequiredMl": 500,
+    "estimatedKcalPerServing": 380,
+    "ingredients": [
+      {
+        "name": "Суп-пюре быстрого приготовления",
+        "quantity": 100
+      },
+      {
+        "name": "Сухое молоко",
+        "quantity": 20
+      },
+      {
+        "name": "Сухари",
+        "quantity": 40
+      },
+      {
+        "name": "Масло растительное",
+        "quantity": 10
+      }
+    ],
+    "steps": [
+      "Смесь залить горячей водой.",
+      "Размешать до однородности.",
+      "Добавить сухари и масло."
+    ],
+    "notes": "",
+    "tags": [
+      "обед",
+      "быстро"
+    ]
+  },
+  {
+    "id": "recipe_036",
+    "name": "Каша с арахисовой пастой",
+    "category": "Завтрак",
+    "servings": 2,
+    "cookingTime": 8,
+    "waterRequiredMl": 400,
+    "estimatedKcalPerServing": 620,
+    "ingredients": [
+      {
+        "name": "Овсяные хлопья",
+        "quantity": 160
+      },
+      {
+        "name": "Арахисовая паста",
+        "quantity": 40
+      },
+      {
+        "name": "Сухое молоко",
+        "quantity": 30
+      },
+      {
+        "name": "Сахар",
+        "quantity": 10
+      }
+    ],
+    "steps": [
+      "Запарить овсянку горячей водой.",
+      "Добавить сухое молоко.",
+      "Вмешать арахисовую пасту."
+    ],
+    "notes": "Калорийный вариант для активного дня.",
+    "tags": [
+      "завтрак"
+    ]
+  },
+  {
+    "id": "recipe_037",
+    "name": "Кускус с курицей и лимоном",
+    "category": "Обед",
+    "servings": 2,
+    "cookingTime": 10,
+    "waterRequiredMl": 450,
+    "estimatedKcalPerServing": 570,
+    "ingredients": [
+      {
+        "name": "Кускус",
+        "quantity": 180
+      },
+      {
+        "name": "Курица консервированная",
+        "quantity": 130
+      },
+      {
+        "name": "Лимон сушёный",
+        "quantity": 8
+      },
+      {
+        "name": "Масло растительное",
+        "quantity": 12
+      },
+      {
+        "name": "Соль",
+        "quantity": 2
+      }
+    ],
+    "steps": [
+      "Кускус залить кипятком.",
+      "Добавить курицу, лимон и масло.",
+      "Накрыть на 5 минут, перемешать."
+    ],
+    "notes": "",
+    "tags": [
+      "обед",
+      "быстро"
+    ]
+  },
+  {
+    "id": "recipe_038",
+    "name": "Овсяный перекус без варки",
+    "category": "Перекус",
+    "servings": 2,
+    "cookingTime": 3,
+    "waterRequiredMl": 150,
+    "estimatedKcalPerServing": 420,
+    "ingredients": [
+      {
+        "name": "Овсяные хлопья",
+        "quantity": 100
+      },
+      {
+        "name": "Сухое молоко",
+        "quantity": 25
+      },
+      {
+        "name": "Изюм",
+        "quantity": 30
+      },
+      {
+        "name": "Мёд",
+        "quantity": 20
+      }
+    ],
+    "steps": [
+      "Смешать хлопья, сухое молоко и изюм.",
+      "Добавить немного воды и мёд.",
+      "Дать набухнуть 2–3 минуты."
+    ],
+    "notes": "",
+    "tags": [
+      "перекус"
+    ]
+  },
+  {
+    "id": "recipe_039",
+    "name": "Полента с сыром",
+    "category": "Ужин",
+    "servings": 2,
+    "cookingTime": 12,
+    "waterRequiredMl": 500,
+    "estimatedKcalPerServing": 510,
+    "ingredients": [
+      {
+        "name": "Кукурузная крупа",
+        "quantity": 160
+      },
+      {
+        "name": "Сыр твёрдый",
+        "quantity": 50
+      },
+      {
+        "name": "Масло сливочное",
+        "quantity": 15
+      },
+      {
+        "name": "Соль",
+        "quantity": 3
+      }
+    ],
+    "steps": [
+      "Крупу постепенно всыпать в кипящую воду.",
+      "Помешивать до загустения.",
+      "Добавить сыр и масло."
+    ],
+    "notes": "",
+    "tags": [
+      "ужин",
+      "вегетарианское"
+    ]
+  },
+  {
+    "id": "recipe_040",
+    "name": "Томатная паста с макаронами",
+    "category": "Ужин",
+    "servings": 2,
+    "cookingTime": 15,
+    "waterRequiredMl": 550,
+    "estimatedKcalPerServing": 520,
+    "ingredients": [
+      {
+        "name": "Макароны",
+        "quantity": 180
+      },
+      {
+        "name": "Томатная паста",
+        "quantity": 35
+      },
+      {
+        "name": "Сыр твёрдый",
+        "quantity": 40
+      },
+      {
+        "name": "Оливковое масло",
+        "quantity": 10
+      },
+      {
+        "name": "Сушёная зелень",
+        "quantity": 3
+      }
+    ],
+    "steps": [
+      "Сварить макароны.",
+      "Смешать томатную пасту с небольшим количеством воды.",
+      "Добавить масло, зелень и сыр."
+    ],
+    "notes": "",
+    "tags": [
+      "ужин",
+      "вегетарианское"
+    ]
+  },
+  {
+    "id": "recipe_041",
+    "name": "Картофельный суп с сухарями",
+    "category": "Обед",
+    "servings": 2,
+    "cookingTime": 12,
+    "waterRequiredMl": 650,
+    "estimatedKcalPerServing": 390,
+    "ingredients": [
+      {
+        "name": "Картофель сушёный",
+        "quantity": 80
+      },
+      {
+        "name": "Овощи сушёные",
+        "quantity": 25
+      },
+      {
+        "name": "Бульонный кубик",
+        "quantity": 8
+      },
+      {
+        "name": "Сухари",
+        "quantity": 50
+      },
+      {
+        "name": "Сушёная зелень",
+        "quantity": 3
+      }
+    ],
+    "steps": [
+      "Картофель и овощи варить в воде с бульоном.",
+      "Довести до мягкости.",
+      "Добавить сухари перед подачей."
+    ],
+    "notes": "",
+    "tags": [
+      "обед",
+      "суп"
+    ]
+  },
+  {
+    "id": "recipe_042",
+    "name": "Рис с яйцом и соевым соусом",
+    "category": "Ужин",
+    "servings": 2,
+    "cookingTime": 20,
+    "waterRequiredMl": 500,
+    "estimatedKcalPerServing": 540,
+    "ingredients": [
+      {
+        "name": "Рис",
+        "quantity": 180
+      },
+      {
+        "name": "Яичный порошок",
+        "quantity": 35
+      },
+      {
+        "name": "Соевый соус",
+        "quantity": 15
+      },
+      {
+        "name": "Масло растительное",
+        "quantity": 15
+      },
+      {
+        "name": "Овощи сушёные",
+        "quantity": 25
+      }
+    ],
+    "steps": [
+      "Рис сварить с овощами.",
+      "Яичный порошок развести и вмешать в горячий рис.",
+      "Добавить соевый соус и масло, тщательно прогреть."
+    ],
+    "notes": "",
+    "tags": [
+      "ужин"
+    ]
+  },
+  {
+    "id": "recipe_043",
+    "name": "Фруктовый кисель",
+    "category": "Напиток",
+    "servings": 2,
+    "cookingTime": 7,
+    "waterRequiredMl": 500,
+    "estimatedKcalPerServing": 180,
+    "ingredients": [
+      {
+        "name": "Кисель сухой",
+        "quantity": 40
+      },
+      {
+        "name": "Сухофрукты",
+        "quantity": 30
+      },
+      {
+        "name": "Сахар",
+        "quantity": 10
+      }
+    ],
+    "steps": [
+      "Сухофрукты прокипятить 3–5 минут.",
+      "Добавить порошок киселя, размешивая.",
+      "Довести до нужной густоты."
+    ],
+    "notes": "",
+    "tags": [
+      "напиток"
+    ]
+  },
+  {
+    "id": "recipe_044",
+    "name": "Бульон с сухарями и сыром",
+    "category": "Обед / лёгкий",
+    "servings": 2,
+    "cookingTime": 5,
+    "waterRequiredMl": 450,
+    "estimatedKcalPerServing": 300,
+    "ingredients": [
+      {
+        "name": "Бульонный кубик",
+        "quantity": 8
+      },
+      {
+        "name": "Сухари",
+        "quantity": 60
+      },
+      {
+        "name": "Сыр твёрдый",
+        "quantity": 40
+      },
+      {
+        "name": "Сушёная зелень",
+        "quantity": 3
+      }
+    ],
+    "steps": [
+      "Растворить бульон в горячей воде.",
+      "Добавить сухари и сыр непосредственно перед едой."
+    ],
+    "notes": "Лёгкий приём пищи, дополните калорийным перекусом при большой нагрузке.",
+    "tags": [
+      "обед",
+      "быстро"
+    ]
+  },
+  {
+    "id": "recipe_045",
+    "name": "Творожный десерт из сухой смеси",
+    "category": "Перекус",
+    "servings": 2,
+    "cookingTime": 5,
+    "waterRequiredMl": 150,
+    "estimatedKcalPerServing": 330,
+    "ingredients": [
+      {
+        "name": "Творог сухой",
+        "quantity": 50
+      },
+      {
+        "name": "Сухое молоко",
+        "quantity": 20
+      },
+      {
+        "name": "Сухофрукты",
+        "quantity": 35
+      },
+      {
+        "name": "Сахар",
+        "quantity": 10
+      }
+    ],
+    "steps": [
+      "Сухую смесь развести небольшим количеством воды.",
+      "Добавить измельчённые сухофрукты.",
+      "Дать постоять 3–5 минут."
+    ],
+    "notes": "Состав и срок хранения сухого творога проверяйте на упаковке.",
+    "tags": [
+      "перекус"
+    ]
+  }
+]

@@ -1,0 +1,2 @@
+const {contextBridge,ipcRenderer}=require('electron')
+contextBridge.exposeInMainWorld('trekplan',{read:(name,fallback)=>ipcRenderer.invoke('data:read',name,fallback),write:(name,data)=>ipcRenderer.invoke('data:write',name,data),exportFile:(filename,content)=>ipcRenderer.invoke('data:export',filename,content)})

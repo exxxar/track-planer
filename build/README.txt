@@ -1,0 +1,1 @@
+Add a Windows icon file named icon.ico here before custom icon packaging. electron-builder will use default icon if absent.

@@ -1,0 +1,1249 @@
+[
+  {
+    "id": "food_001",
+    "name": "Овсяные хлопья",
+    "category": "Крупы",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 370,
+      "protein": 13.5,
+      "fat": 6.5,
+      "carbs": 60
+    },
+    "waterRequiredMlPer100g": 250,
+    "requiresCooking": true,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "завтрак",
+      "углеводы"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_002",
+    "name": "Гречка",
+    "category": "Крупы",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 343,
+      "protein": 13.3,
+      "fat": 3.4,
+      "carbs": 71.5
+    },
+    "waterRequiredMlPer100g": 250,
+    "requiresCooking": true,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "гарнир"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_003",
+    "name": "Рис",
+    "category": "Крупы",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 360,
+      "protein": 7,
+      "fat": 0.7,
+      "carbs": 79
+    },
+    "waterRequiredMlPer100g": 250,
+    "requiresCooking": true,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "гарнир"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_004",
+    "name": "Пшено",
+    "category": "Крупы",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 348,
+      "protein": 11.5,
+      "fat": 3.3,
+      "carbs": 69
+    },
+    "waterRequiredMlPer100g": 250,
+    "requiresCooking": true,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "каша"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_005",
+    "name": "Булгур",
+    "category": "Крупы",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 342,
+      "protein": 12.3,
+      "fat": 1.3,
+      "carbs": 75
+    },
+    "waterRequiredMlPer100g": 220,
+    "requiresCooking": true,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "гарнир"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_006",
+    "name": "Кускус",
+    "category": "Крупы",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 376,
+      "protein": 12.8,
+      "fat": 0.6,
+      "carbs": 77
+    },
+    "waterRequiredMlPer100g": 180,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "быстро"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_007",
+    "name": "Макароны",
+    "category": "Макароны",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 350,
+      "protein": 12,
+      "fat": 1.5,
+      "carbs": 72
+    },
+    "waterRequiredMlPer100g": 300,
+    "requiresCooking": true,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "гарнир"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_008",
+    "name": "Лапша быстрого приготовления",
+    "category": "Макароны",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 450,
+      "protein": 9,
+      "fat": 18,
+      "carbs": 62
+    },
+    "waterRequiredMlPer100g": 400,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "быстро"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_009",
+    "name": "Пюре быстрого приготовления",
+    "category": "Сухие продукты",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 360,
+      "protein": 8,
+      "fat": 1,
+      "carbs": 80
+    },
+    "waterRequiredMlPer100g": 400,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "быстро"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_010",
+    "name": "Мюсли",
+    "category": "Завтраки",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 370,
+      "protein": 10,
+      "fat": 7,
+      "carbs": 67
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "завтрак"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_011",
+    "name": "Гранола",
+    "category": "Завтраки",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 450,
+      "protein": 10,
+      "fat": 18,
+      "carbs": 60
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "завтрак",
+      "калорийное"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_012",
+    "name": "Сухое молоко",
+    "category": "Молочные",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 480,
+      "protein": 26,
+      "fat": 26,
+      "carbs": 38
+    },
+    "waterRequiredMlPer100g": 300,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "завтрак"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_013",
+    "name": "Сыр твердый",
+    "category": "Молочные",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 350,
+      "protein": 25,
+      "fat": 27,
+      "carbs": 0
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "белок"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_014",
+    "name": "Сыр плавленый",
+    "category": "Молочные",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 300,
+      "protein": 12,
+      "fat": 25,
+      "carbs": 3
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "белок"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_015",
+    "name": "Масло сливочное",
+    "category": "Жиры",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 748,
+      "protein": 0.5,
+      "fat": 82,
+      "carbs": 0.8
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "жиры"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_016",
+    "name": "Масло растительное",
+    "category": "Жиры",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 900,
+      "protein": 0,
+      "fat": 100,
+      "carbs": 0
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "жиры",
+      "калорийное"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_017",
+    "name": "Тушенка говяжья",
+    "category": "Консервы",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 230,
+      "protein": 16,
+      "fat": 18,
+      "carbs": 0
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "белок",
+      "ужин"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_018",
+    "name": "Тушенка свиная",
+    "category": "Консервы",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 300,
+      "protein": 14,
+      "fat": 27,
+      "carbs": 0
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "белок"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_019",
+    "name": "Курица консервированная",
+    "category": "Консервы",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 170,
+      "protein": 24,
+      "fat": 7,
+      "carbs": 0
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "белок"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_020",
+    "name": "Рыба консервированная в масле",
+    "category": "Консервы",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 220,
+      "protein": 20,
+      "fat": 15,
+      "carbs": 0
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "белок"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_021",
+    "name": "Тунец консервированный",
+    "category": "Консервы",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 120,
+      "protein": 26,
+      "fat": 1,
+      "carbs": 0
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "белок"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_022",
+    "name": "Паштет",
+    "category": "Консервы",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 280,
+      "protein": 12,
+      "fat": 25,
+      "carbs": 2
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "перекус"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_023",
+    "name": "Фасоль консервированная",
+    "category": "Консервы",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 95,
+      "protein": 6,
+      "fat": 0.5,
+      "carbs": 16
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "белок"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_024",
+    "name": "Горошек консервированный",
+    "category": "Консервы",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 75,
+      "protein": 5,
+      "fat": 0.5,
+      "carbs": 12
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "гарнир"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_025",
+    "name": "Сублимированное мясо",
+    "category": "Сублиматы",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 350,
+      "protein": 55,
+      "fat": 12,
+      "carbs": 5
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "легкий",
+      "белок"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_026",
+    "name": "Сублимированный суп",
+    "category": "Сублиматы",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 350,
+      "protein": 12,
+      "fat": 8,
+      "carbs": 55
+    },
+    "waterRequiredMlPer100g": 450,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "быстро"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_027",
+    "name": "Сублимированное блюдо",
+    "category": "Сублиматы",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 420,
+      "protein": 18,
+      "fat": 15,
+      "carbs": 55
+    },
+    "waterRequiredMlPer100g": 450,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "быстро"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_028",
+    "name": "Сушеные овощи",
+    "category": "Сухие продукты",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 280,
+      "protein": 12,
+      "fat": 2,
+      "carbs": 55
+    },
+    "waterRequiredMlPer100g": 300,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "суп"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_029",
+    "name": "Сухари",
+    "category": "Хлеб",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 350,
+      "protein": 10,
+      "fat": 5,
+      "carbs": 70
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "перекус"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_030",
+    "name": "Хлебцы",
+    "category": "Хлеб",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 350,
+      "protein": 11,
+      "fat": 3,
+      "carbs": 70
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "перекус"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_031",
+    "name": "Лаваш",
+    "category": "Хлеб",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 280,
+      "protein": 9,
+      "fat": 2,
+      "carbs": 55
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "обед"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_032",
+    "name": "Арахис",
+    "category": "Орехи",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 570,
+      "protein": 26,
+      "fat": 49,
+      "carbs": 16
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "перекус",
+      "калорийное"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_033",
+    "name": "Миндаль",
+    "category": "Орехи",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 600,
+      "protein": 21,
+      "fat": 53,
+      "carbs": 21
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "перекус"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_034",
+    "name": "Грецкий орех",
+    "category": "Орехи",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 650,
+      "protein": 15,
+      "fat": 65,
+      "carbs": 14
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "перекус",
+      "калорийное"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_035",
+    "name": "Кешью",
+    "category": "Орехи",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 550,
+      "protein": 18,
+      "fat": 44,
+      "carbs": 30
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "перекус"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_036",
+    "name": "Изюм",
+    "category": "Сухофрукты",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 300,
+      "protein": 3,
+      "fat": 0.5,
+      "carbs": 79
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "перекус"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_037",
+    "name": "Курага",
+    "category": "Сухофрукты",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 240,
+      "protein": 5,
+      "fat": 0.5,
+      "carbs": 63
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "перекус"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_038",
+    "name": "Финики",
+    "category": "Сухофрукты",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 280,
+      "protein": 2,
+      "fat": 0.5,
+      "carbs": 75
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "перекус"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_039",
+    "name": "Шоколад темный",
+    "category": "Сладости",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 550,
+      "protein": 8,
+      "fat": 35,
+      "carbs": 50
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "перекус",
+      "калорийное"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_040",
+    "name": "Шоколад молочный",
+    "category": "Сладости",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 530,
+      "protein": 7,
+      "fat": 30,
+      "carbs": 58
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "перекус"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_041",
+    "name": "Батончик мюсли",
+    "category": "Сладости",
+    "weightPerUnit": 40,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 160,
+      "protein": 3,
+      "fat": 5,
+      "carbs": 25
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "перекус"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_042",
+    "name": "Энергетический батончик",
+    "category": "Сладости",
+    "weightPerUnit": 60,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 250,
+      "protein": 9,
+      "fat": 10,
+      "carbs": 33
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "перекус"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_043",
+    "name": "Сахар",
+    "category": "Сладости",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 400,
+      "protein": 0,
+      "fat": 0,
+      "carbs": 100
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "добавка"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_044",
+    "name": "Мед",
+    "category": "Сладости",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 320,
+      "protein": 0,
+      "fat": 0,
+      "carbs": 80
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "добавка"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_045",
+    "name": "Джем",
+    "category": "Сладости",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 250,
+      "protein": 0.5,
+      "fat": 0,
+      "carbs": 65
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "завтрак"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_046",
+    "name": "Соль",
+    "category": "Приправы",
+    "weightPerUnit": 10,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 0,
+      "protein": 0,
+      "fat": 0,
+      "carbs": 0
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "приправы"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_047",
+    "name": "Чай черный",
+    "category": "Напитки",
+    "weightPerUnit": 2,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 0,
+      "protein": 0,
+      "fat": 0,
+      "carbs": 0
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "напиток"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_048",
+    "name": "Кофе растворимый",
+    "category": "Напитки",
+    "weightPerUnit": 2,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 100,
+      "protein": 10,
+      "fat": 0,
+      "carbs": 20
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "напиток"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_049",
+    "name": "Какао",
+    "category": "Напитки",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 400,
+      "protein": 20,
+      "fat": 20,
+      "carbs": 50
+    },
+    "waterRequiredMlPer100g": 250,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "напиток"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_050",
+    "name": "Яичный порошок",
+    "category": "Сухие продукты",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 550,
+      "protein": 45,
+      "fat": 38,
+      "carbs": 5
+    },
+    "waterRequiredMlPer100g": 200,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "белок"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_051",
+    "name": "Сухая смесь для омлета",
+    "category": "Завтраки",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 450,
+      "protein": 35,
+      "fat": 25,
+      "carbs": 25
+    },
+    "waterRequiredMlPer100g": 250,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "завтрак"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_052",
+    "name": "Сухая смесь для блинов",
+    "category": "Завтраки",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 370,
+      "protein": 10,
+      "fat": 5,
+      "carbs": 70
+    },
+    "waterRequiredMlPer100g": 200,
+    "requiresCooking": true,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "завтрак"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_053",
+    "name": "Сухой кисель",
+    "category": "Напитки",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 350,
+      "protein": 0,
+      "fat": 0,
+      "carbs": 85
+    },
+    "waterRequiredMlPer100g": 300,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "напиток"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_054",
+    "name": "Бульонный кубик",
+    "category": "Приправы",
+    "weightPerUnit": 10,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 200,
+      "protein": 10,
+      "fat": 10,
+      "carbs": 20
+    },
+    "waterRequiredMlPer100g": 250,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "суп"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_055",
+    "name": "Томатная паста",
+    "category": "Сухие продукты",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 80,
+      "protein": 4,
+      "fat": 0.5,
+      "carbs": 15
+    },
+    "waterRequiredMlPer100g": 0,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "соус"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_056",
+    "name": "Сушеный лук",
+    "category": "Сухие продукты",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 330,
+      "protein": 10,
+      "fat": 2,
+      "carbs": 65
+    },
+    "waterRequiredMlPer100g": 250,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "приправы"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_057",
+    "name": "Сушеная морковь",
+    "category": "Сухие продукты",
+    "weightPerUnit": 100,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 300,
+      "protein": 7,
+      "fat": 1,
+      "carbs": 65
+    },
+    "waterRequiredMlPer100g": 300,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "суп"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_058",
+    "name": "Протеиновый порошок",
+    "category": "Спортивное питание",
+    "weightPerUnit": 30,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 120,
+      "protein": 23,
+      "fat": 2,
+      "carbs": 3
+    },
+    "waterRequiredMlPer100g": 250,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "белок"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  },
+  {
+    "id": "food_059",
+    "name": "Изотоник порошковый",
+    "category": "Напитки",
+    "weightPerUnit": 30,
+    "unit": "г",
+    "nutritionPer100g": {
+      "calories": 105,
+      "protein": 0,
+      "fat": 0,
+      "carbs": 25
+    },
+    "waterRequiredMlPer100g": 500,
+    "requiresCooking": false,
+    "shelfLifeDays": 365,
+    "price": null,
+    "tags": [
+      "напиток"
+    ],
+    "notes": "Пищевая ценность ориентировочная; сверяйте с упаковкой."
+  }
+]
