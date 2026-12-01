@@ -306,3 +306,71 @@ th.sortable{cursor:pointer;user-select:none;white-space:nowrap;transition:color 
 .participant-product-group .table-wrap{padding:0 12px 12px}
 .participant-product-group td{vertical-align:middle}
 @media(max-height:700px){.sidebar{padding-top:16px;padding-bottom:12px}.brand{padding-bottom:16px}.trip-chip{margin-bottom:10px}.sidebar nav button{padding:9px 12px}.sidebar-bottom{padding-top:8px}}
+/* v0.29: SMTP, diagnostics, update check, load analysis and medical kit */
+.settings-page{display:flex;flex-direction:column;gap:14px}.settings-panel{display:flex;flex-direction:column;gap:12px}.settings-panel>label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600}.settings-panel input{width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--surface-soft);color:var(--text)}.settings-panel .form-grid{margin:0}.debug-log{max-height:360px;overflow:auto;white-space:pre-wrap;word-break:break-word;background:#111b15;color:#d0e7d2;border:1px solid #2b4032;border-radius:12px;padding:14px;font:12px/1.5 Consolas,monospace}.medical-warning{padding:12px 14px;border:1px solid #f0d7a4;background:#fff9e9;color:#775521;border-radius:10px;font-size:13px;line-height:1.5}.medical-page .panel-head{align-items:flex-start;gap:12px;flex-wrap:wrap}.medical-page .panel-head .actions{display:flex;gap:8px;flex-wrap:wrap}.medical-purchase-panel{border-left:4px solid #d69a52}.medical-fill{background:linear-gradient(90deg,#d99d57,#e5b97d)}.mail-results{display:flex;flex-direction:column;gap:10px}.mail-result-row{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--border);padding:12px;border-radius:12px;background:var(--surface-soft)}.mail-status{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;flex:none;font-weight:800}.mail-status.ok{background:#dff3e4;color:#277241}.mail-status.fail{background:#fde5e5;color:#a33b3b}.mail-result-row small,.mail-result-row p{display:block;color:var(--muted);margin:4px 0}.distance-chart{display:flex;flex-direction:column;gap:10px;margin:12px 0 18px}.distance-bar-row{display:grid;grid-template-columns:110px 1fr 60px;align-items:center;gap:10px}.distance-bar-row label{font-size:12px;font-weight:600}.distance-bar-row label small{display:block;color:var(--muted);font-weight:400}.distance-bar-track{height:16px;background:var(--surface-soft);border-radius:9px;overflow:hidden}.distance-bar{height:100%;background:linear-gradient(90deg,#54a778,#28774b);border-radius:9px;min-width:0}.distance-bar-row>strong{font-size:12px;text-align:right}.load-analysis-modal{display:flex;flex-direction:column;gap:12px}.load-analysis-modal h3{margin:0}.load-analysis-modal ul{padding-left:22px}.update-modal{display:flex;flex-direction:column;gap:10px}.update-modal code{word-break:break-all}.participant-product-head .btn:disabled{opacity:.5;cursor:not-allowed}.status-pill.status-missing{background:#fff0df;color:#8d5b22}
+@media(max-width:900px){.distance-bar-row{grid-template-columns:80px 1fr 55px}.medical-page .table-wrap{overflow-x:auto}}
+
+/* v0.29.1 — spacing and form-control polish */
+.medical-page>.panel{padding:18px 20px 20px!important;overflow:hidden}
+.medical-page .panel-head{padding:4px 2px 18px!important;margin:0 0 12px}
+.medical-page .panel-head>div:first-child{padding:0 4px;min-width:220px;flex:1}
+.medical-page .medical-warning{margin:0 2px 14px;padding:13px 16px}
+.medical-page .section-stats{padding:0 2px;margin:0 0 14px;flex-wrap:wrap}
+.medical-page .table-wrap{padding:0 2px 2px!important;margin:0;overflow-x:auto}
+.medical-page table{min-width:850px}
+.medical-page th,.medical-page td{padding:12px 14px}
+.shopping-note{padding:18px 20px!important;align-items:flex-start}
+.shopping-note>svg{margin:2px 0 0 2px;flex-shrink:0}
+.shopping-note-text{padding:2px 4px;line-height:1.6;min-width:0}
+.shopping-note-text strong{display:block;margin-bottom:6px}
+.shopping-note-text p{margin:0;line-height:1.65}
+.settings-panel input,.settings-panel textarea,.settings-panel select,
+.settings-panel .form-grid input,.settings-panel .form-grid textarea,.settings-panel .form-grid select{
+ display:block;width:100%;min-width:0;box-sizing:border-box;padding:11px 12px!important;
+ border:1px solid #d5e0d6!important;border-radius:9px!important;
+ background:#f8fbf8!important;color:#26382b!important;
+ font-size:13px!important;line-height:1.35;outline:none!important;
+ box-shadow:inset 0 1px 2px #172a1808!important;transition:border-color .15s,box-shadow .15s,background .15s;
+}
+.settings-panel input:focus,.settings-panel textarea:focus,.settings-panel select:focus{
+ border-color:#79a47c!important;background:#fff!important;box-shadow:0 0 0 3px #79a97922!important;
+}
+.settings-panel input[type="checkbox"]{width:17px!important;height:17px;padding:0!important;accent-color:#34734a;box-shadow:none!important;background:transparent!important}
+.settings-panel .form-grid{padding:16px 20px!important;gap:14px}
+.settings-panel .form-grid label{gap:7px;margin:0;font-size:12px}
+.settings-panel .form-grid .checkbox{align-items:center;gap:9px}
+.settings-panel .actions{padding:0 20px 18px;display:flex;flex-wrap:wrap;gap:9px}
+.settings-panel .debug-log{margin:0 20px 18px}
+.settings-panel .panel-head{padding:18px 20px!important}
+.settings-panel>label{padding:0 20px}
+.settings-panel>label input{padding:11px 12px!important}
+.settings-panel>p{padding:0 20px 16px!important}
+
+/* Medical kit table: notes beneath the item name */
+.medical-note-under-name{display:block;margin-top:4px;color:var(--muted,#7b8b82);font-size:11px;line-height:1.45;white-space:normal;max-width:360px}
+.medical-page table td:first-child{min-width:190px}
+.medical-page .status{white-space:nowrap}
+.medical-note-sort{display:block;margin-top:3px;font-size:10px;font-weight:500;color:var(--muted,#7b8b82);cursor:pointer}
+.medical-note-sort:hover{color:var(--accent,#2f6848)}
+
+/* AI calorie recipe generator and day-ration proposal */
+.calorie-form{padding:20px}
+.calorie-form>p{margin:0 0 15px;line-height:1.6}
+.calorie-form label{display:flex;flex-direction:column;gap:7px;margin:14px 0;font-size:12px;font-weight:700;color:#66776a}
+.calorie-form input,.calorie-form textarea{width:100%;border:1px solid #dfe8df;border-radius:9px;padding:10px 12px;background:#fbfdfb;color:#26382b;outline:none;font:inherit;font-weight:400}
+.calorie-form input:focus,.calorie-form textarea:focus{border-color:#82a77a;box-shadow:0 0 0 3px #79a97920}
+.generated-recipes{padding:18px}
+.generated-recipe-card{border:1px solid #e4ebe4;border-radius:12px;padding:15px;margin:12px 0;background:#fbfdfb}
+.generated-recipe-card h3{margin:0 0 8px;font-size:16px}
+.generated-recipe-card h4{font-size:12px;margin:12px 0 6px}
+.generated-recipe-card ol{padding-left:20px;line-height:1.65}
+.generated-recipe-card .btn{margin-top:10px}
+.ai-plan-review{padding:18px}
+.ai-plan-review>p{line-height:1.6}
+.ai-plan-review .ai-plan-meal{border:1px solid #e5ebe5;border-radius:10px;padding:12px;margin:10px 0}
+.ai-plan-review .ai-plan-meal p{margin:6px 0}
+@media(max-width:850px){.recipe-ai-toolbar{flex-wrap:wrap}.plan-toolbar{flex-wrap:wrap}.day-scroll{min-width:100%}}
+.restore-plan-panel{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:18px;padding:22px!important;flex-wrap:wrap}.restore-plan-panel h3{margin:0 0 6px}.restore-plan-panel p{margin:0;max-width:620px}.restore-plan-panel .btn{min-height:44px}
+
+/* v0.29.7: visual button selector for menu-generation styles */
+.diversity-picker{margin:14px 0}.diversity-label{display:block;margin:0 0 8px;font-size:12px;font-weight:700;color:#66776a}.diversity-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.diversity-option{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;padding:12px;border:1px solid #dfe8df;border-radius:12px;background:#fbfdfb;color:#334638;cursor:pointer;transition:all .16s ease;min-width:0}.diversity-option:hover{border-color:#9cbd98;background:#f4faf3;transform:translateY(-1px)}.diversity-option.active{border:2px solid #4d8654;background:linear-gradient(135deg,#edf8ec,#f7fcf6);box-shadow:0 0 0 3px #68a96b1a;padding:11px}.diversity-icon{font-size:21px;line-height:1.2}.diversity-option strong{font-size:12px}.diversity-option small{font-size:10px;line-height:1.4;color:#718174;font-weight:400}.diversity-option.active strong{color:#2f6848}@media(max-width:480px){.diversity-options{grid-template-columns:1fr 1fr}.diversity-option{padding:10px}}

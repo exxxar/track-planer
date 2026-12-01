@@ -40,3 +40,5 @@ coverage/
 
 # Electron packaging cache
 /electron-builder-cache/
+# Local diagnostics
+debug-log.txt
